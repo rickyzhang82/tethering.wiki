@@ -26,7 +26,9 @@ In this use case, you can share your iPhone LTE connections to many devices.
 For Mac users, set up your DNS server points to iPhone. It works perfectly with DNS and default proxy configuration provided by Mavericks. You can always fall back to tscoks if Mavericks doesn't socksify your application.
 
 For iPad users, set up your DNS server points to iPhone. In iPad wifi setting, enter socks.pac url==>
+
     http://iphone_ip:8080/socks.pac
+
 This will make iPad retrieve socks5 setting hosted in iPhone http server.
 
 I have confirmed this use case with portable wifi router (HooToo® TripMate HT-TM01 Wireless N150 Portable Travel Router). Mavericks system wide socks proxy connection can make the following apps: Safari, Mail and Evernote connect through iPhone socks5 proxy.
