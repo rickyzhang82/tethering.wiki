@@ -1,5 +1,6 @@
 Depending on how you create a wifi network, there are two different use cases. Use case 2 is a perfect way for Macbook air. However, it requires an additional portable wifi router.
 
+**Note:** When connect your iPhone to a wifi network, make sure that iPhone DNS don't set to iPhone IP itself or any public DNS. Somehow, if you set 1 (an arbitrary number), it works. In any case, if you will see a wifi signal bar, instead of **LTE** icon on the upper left. This means your configuration is **not** right. Find your way to get **LTE** icon back.
 
 ##  Use case 1
 
@@ -14,6 +15,8 @@ For Mac users, I have confirmed in Mavericks that system wide default proxy conf
 Although system wide proxy failed, you are still able to use Firefox and Chrome for web browse by setting up socks proxy individually. For configuration details, please refer to [Outstanding issues & Workaround](https://github.com/rickyzhang82/tethering/wiki/Outstanding-issues-&-Workaround).
 
 For other network application using BSD POSIX socket API, you are able to use tsocks to socksify application. I have added my additional patch to tsocks in my another github [tsocks project] (https://github.com/rickyzhang82/tsocks_dnsdirect)
+
+Here is another [step-by-step instruction](https://www.reddit.com/r/iphone/comments/41cx00/sideload_a_tethering_app_for_your_iphone/) by Rand_o.
  
 ## Use case 2
 
