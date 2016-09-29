@@ -30,6 +30,8 @@ Planned new features under development:
 
 2. ~~Refactor GUI to be more user friendly.~~ [Done.]
 
+3. Add DHCP server and send proxy configuration over WPAD. [testing on iDevice]
+
 ## Additional Links
 
 [Configuration](https://github.com/rickyzhang82/tethering/wiki/Configuration)
