@@ -28,7 +28,7 @@ Planned new features under development:
 
 1. ~~Add HTTP proxy. This is for iPad device which only support HTTP proxy.~~ [Done.]
 
-2. Refactor GUI to be more user friendly.[need help.]
+2. ~~Refactor GUI to be more user friendly.~~ [Done.]
 
 ## Additional Links
 
