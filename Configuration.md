@@ -20,13 +20,30 @@ Here is another [step-by-step instruction](https://www.reddit.com/r/iphone/comme
 
 Create a wifi network from your portable router. 
 
-Connect your devices and iPhone to this wifi network. You will use your iPhone as proxy and DNS server.
+Connect your devices and iPhone to this wifi network. You will use your iPhone as proxy and DNS server. In this use case, you can share your iPhone LTE connections to many devices. 
 
-In this use case, you can share your iPhone LTE connections to many devices. 
+Here is a concrete example:
 
-For Mac users, set up your DNS server points to iPhone and specify socks5 protocol IP and port to iPhone. It works perfectly with DNS and default proxy configuration provided. You can always fall back to tscoks if Mac OS X doesn't socksify your application.
+Your portable wifi router
+ * IP is 192.168.2.1
 
-For iPad users, set up your DNS server points to iPhone. In iPad wifi setting, enter socks.pac url:
+Your iPhone connects to the router as access point thus,
+ * wifi router IP as gateway
+ * IP is 192.168.2.2 
+ * Network mask is 255.255.255.0. 
+ * Note that do NOT setup DNS on your iPhone.
+
+Your devices connects to the router as access point thus,
+ * wifi router IP as gateway. 
+ * IP is 192.168.2.3 
+ * Network mask is 255.255.255.0
+ * DNS points to your iPhone IP 192.168.2.2
+ * If you can use socks5, socks5 protocol IP points to your iPhone
+ * If you can use socks5, socks5 protocol port points to the port listed on App
+
+For Mac users, it works perfectly with DNS and default proxy configuration provided. You can always fall back to tscoks if Mac OS X doesn't socksify your application.
+
+For iPad users, you may not be able to specify socks5 protocol. Thus, set up your DNS server points to iPhone. In iPad wifi setting, enter socks.pac url:
 
 ```
     http://iphone_ip:8080/socks.pac
