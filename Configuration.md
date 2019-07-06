@@ -8,7 +8,7 @@ Connect your iPhone to this wifi network. Please do **NOT** set up DNS nor route
 
 In this use case, you can only share your iPhone tethering with only one device. 
 
-For Mac users, I have confirmed in Mavericks that system wide default proxy configuration didn't work properly. This is due to DNS configuration when creating Ad-hoc wifi network. Running "scutil --dns", I can't see DNS configuration in default resolver. 
+For Mac users, I have confirmed in Mavericks that system wide default proxy configuration didn't work properly. This is due to DNS configuration in Ad-hoc wifi network. Running "scutil --dns", I can't see DNS configuration in default resolver. 
 
 Although system wide proxy failed, you are still able to use Firefox and Chrome for web browse by setting up socks proxy individually. For configuration details, please refer to [Outstanding issues & Workaround](https://github.com/rickyzhang82/tethering/wiki/Outstanding-issues-&-Workaround).
 
