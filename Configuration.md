@@ -24,35 +24,23 @@ Connect your devices and iPhone to this wifi network. You will use your iPhone a
 
 Here is a concrete example:
 
-Your portable wifi router
- * IP is 192.168.2.1
+1. Your portable wifi router
+   * IP is `192.168.2.1`.
+1. Your iPhone connects to the router as access point
+   * wifi router IP `192.168.2.1` as gateway
+   * IP is `192.168.2.2`.
+   * Network mask is `255.255.255.0`. 
+   * Note that do **NOT** setup DNS on your iPhone.
+1. Your devices connects to the router as access point
+   * wifi router IP `192.168.2.1` as gateway. 
+   * IP is `192.168.2.3`.
+   * Network mask is `255.255.255.0`.
+   * DNS points to your iPhone IP `192.168.2.2`.
+   * If you can use automatic http proxy, copy the text value of **automatic proxy** rows from UI, eg `http://your-iphone-name.local:8080/socks.pac`.
+   * If you can set socks5 proxy manually, socks5 protocol IP points to **socks address** from App UI (eg, iPhone IP `192.168.2.2`) and socks5 protocol port points to **socks port** from App UI.
 
-Your iPhone connects to the router as access point thus,
- * wifi router IP as gateway
- * IP is 192.168.2.2 
- * Network mask is 255.255.255.0. 
- * Note that do NOT setup DNS on your iPhone.
+For Mac users, it works perfectly with DNS and automatic or manual proxy configuration provided above. You can fall back to my customized tscoks if Mac OS X global proxy configuration doesn't socksify your application.
 
-Your devices connects to the router as access point thus,
- * wifi router IP as gateway. 
- * IP is 192.168.2.3 
- * Network mask is 255.255.255.0
- * DNS points to your iPhone IP 192.168.2.2
- * If you can use socks5, socks5 protocol IP points to your iPhone
- * If you can use socks5, socks5 protocol port points to the port listed on App
-
-For Mac users, it works perfectly with DNS and default proxy configuration provided. You can always fall back to tscoks if Mac OS X doesn't socksify your application.
-
-For iPad users, you may not be able to specify socks5 protocol. Thus, set up your DNS server points to iPhone. In iPad's wifi setting -> HTTP Proxy -> Configure Proxy -> URL, enter:
-
-the text value of **automatic proxy** rows from UI, eg `http://your-iphone-name.local:8080/socks.pac` 
-
-or replace **socks address** from UI
-
-```
-    http://[socks address]:8080/socks.pac
-```
-
-This will make iPad retrieve socks5 setting hosted in iPhone http server.
+For iPad users, you have to use automatic http proxy. In iPad's wifi setting -> HTTP Proxy -> Configure Proxy -> URL, enter the text value of **automatic proxy** rows from UI, eg `http://your-iphone-name.local:8080/socks.pac`. This will make iPad retrieve socks setting file hosted in iPhone http server.
 
 I have confirmed this use case with my portable wifi router (HooToo® TripMate HT-TM01 Wireless N150 Portable Travel Router). Mac OS X system wide socks proxy connection can make the following apps -- Safari, Mail and Evernote connect through iPhone socks5 proxy.
