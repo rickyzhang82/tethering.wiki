@@ -2,9 +2,9 @@
 
 When ssh from command line with tsocks, it complains that ssh server host name can't be resolved.  
 
-Although socks5 allows connecting to remote host without resolving to IP address, open ssh client in Mac use `getaddrinfo` to resolve host name to IP address before connecting. tsocks did override `getaddrinfo` and `gethostbyname` functions. But such handling depends on configuration parameter `tordns_enable` in `tsocks.conf` configuration file. If `tordns_enable` is false, tsocks resolve it by local DNS configuration. If `tordns_enable` is true, tsocks send DNS resolve command over socks4A protocol.
+Although `socks5` allows connecting to remote host without resolving to IP address, open ssh client in Mac use `getaddrinfo` to resolve host name to IP address before connecting. The stocked version tsocks did override `getaddrinfo` and `gethostbyname` functions. Such handling also depends on the configuration parameter `tordns_enable` in `tsocks.conf` configuration file. If `tordns_enable` is false, tsocks resolves it by local DNS. If `tordns_enable` is true, tsocks send DNS query command over `socks4A` protocol.
 
-Since current proxy only supports socks5, tordns_enable should set as false. In Mavericks, DNS configuration under ad hoc network will be treated as scoped DNS (You can confirm it by running scutil --dns in terminal). 
+Since current proxy only supports `socks5`, tordns_enable should set as false. In Mavericks, DNS configuration in ad hoc network will be treated as scoped DNS (You can confirm it by running scutil --dns in terminal). 
 
 #### 1.1 Workaround for stock version tsock
 
