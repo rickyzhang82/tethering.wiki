@@ -18,7 +18,7 @@ So far I have added the following new features:
 
 1. **[Updated on Nov 10, 2013]** To use SSH by socksify tsocks, I applied a patch for Mac port version tsocks. See my repo https://github.com/rickyzhang82/tsocks_dnsdirect.
 
-1. **[Updated on July 5, 2019]** Added support for iPad tethering. In iPad's wifi setting -> HTTP Proxy -> Configure Proxy -> URL, enter the text in the **automatic proxy** row (eg. `http://myiphone.local:8080/socks.pac`) or directly type in `http://[socks address]:8080/socks.pac`.
+1. **[Updated on July 5, 2019]** Added support for iPad tethering. In iPad's wifi setting -> HTTP Proxy -> Configure Proxy -> URL, enter the text in the **automatic proxy** row (eg. `http://your-iphone-name.local:8080/socks.pac`).
 
 ## What is Next?
 
