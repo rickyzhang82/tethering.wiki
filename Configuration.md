@@ -43,10 +43,14 @@ Your devices connects to the router as access point thus,
 
 For Mac users, it works perfectly with DNS and default proxy configuration provided. You can always fall back to tscoks if Mac OS X doesn't socksify your application.
 
-For iPad users, you may not be able to specify socks5 protocol. Thus, set up your DNS server points to iPhone. In iPad wifi setting, enter socks.pac url:
+For iPad users, you may not be able to specify socks5 protocol. Thus, set up your DNS server points to iPhone. In iPad's wifi setting -> HTTP Proxy -> Configure Proxy -> URL, enter:
+
+the text value of **automatic proxy** rows from UI, eg `http://your-iphone-name.local:8080/socks.pac` 
+
+or replace **socks address** from UI
 
 ```
-    http://iphone_ip:8080/socks.pac
+    http://[socks address]:8080/socks.pac
 ```
 
 This will make iPad retrieve socks5 setting hosted in iPhone http server.
