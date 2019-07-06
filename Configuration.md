@@ -39,7 +39,7 @@ Here is a concrete example:
    * If you can use automatic http proxy, copy the text value of **automatic proxy** rows from UI, eg `http://your-iphone-name.local:8080/socks.pac`.
    * If you can set socks5 proxy manually, socks5 protocol IP points to **socks address** from App UI (eg, iPhone IP `192.168.2.2`) and socks5 protocol port points to **socks port** from App UI.
 
-For Mac users, it works perfectly with DNS and automatic or manual proxy configuration provided above. You can fall back to my customized tscoks if Mac OS X global proxy configuration doesn't socksify your application.
+For Mac users, it works perfectly with DNS and automatic or manual proxy configuration provided above. You can fall back to [my customized tscoks](https://github.com/rickyzhang82/tsocks_dnsdirect) if Mac OS X global proxy configuration doesn't socksify your application, eg ssh and etc.
 
 For iPad users, you have to use automatic http proxy. In iPad's wifi setting -> HTTP Proxy -> Configure Proxy -> URL, enter the text value of **automatic proxy** rows from UI, eg `http://your-iphone-name.local:8080/socks.pac`. This will make iPad retrieve socks setting file hosted in iPhone http server.
 
