@@ -1,26 +1,6 @@
-### 1. Unable to use tsocks to socksify ssh in Mavericks when connect to ad-hoc wifi network
+### 1. OS system wide proxy doesn't work for Git or ssh
 
-When ssh from command line with tsocks, it complains that ssh server host name can't be resolved.  
-
-Although `socks5` allows connecting to remote host without resolving to IP address, open ssh client in Mac use `getaddrinfo` to resolve host name to IP address before connecting. The stocked version tsocks did override `getaddrinfo` and `gethostbyname` functions. Such handling also depends on the configuration parameter `tordns_enable` in `tsocks.conf` configuration file. If `tordns_enable` is false, tsocks resolves it by local DNS. If `tordns_enable` is true, tsocks send DNS query command over `socks4A` protocol.
-
-Since current proxy only supports `socks5`, tordns_enable should set as false. In Mavericks, DNS configuration in ad hoc network will be treated as scoped DNS (You can confirm it by running scutil --dns in terminal). 
-
-#### 1.1 Workaround for stock version tsock
-
-- ~Current workaround is to add a file with domain name to /etc/resolver directory.~
-
-- ~eg, you want to ssh://foo.com~
-
-- ~Add a file named "com" to /etc/resolver:~
-
-- ~_**nameserver**  iPhone IP_~
-
-- ~When you ping foo.com, it should resolve host name by DNS server on iPhone. Now you can run tsocks ssh foo.com~
-
-#### 1.2 Update on Nov 08,2013
-
-- The problem is fixed by patching tsocks. Please use [my customized tsocks here.](https://github.com/rickyzhang82/tsocks_dnsdirect)
+Please use [my customized version tsocks here.](https://github.com/rickyzhang82/tsocks_dnsdirect). In Mac OS, it overrides BSD function related to DNS. It works well in Intel Mac and even Apple Silicon Mac.
 
 
 ### 2. Firefox dones't resolve host name
