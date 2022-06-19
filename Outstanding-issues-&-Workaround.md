@@ -1,4 +1,3 @@
-----
 ### 1. OS system wide proxy doesn't work for Git or ssh
 
 Please use [my customized version tsocks here.](https://github.com/rickyzhang82/tsocks_dnsdirect). In Mac OS, it overrides BSD function related to DNS. It works well in Intel Mac and even Apple Silicon Mac.
@@ -19,4 +18,4 @@ It will uses your socks5 setting, instead of using system wide proxy setting.
 ### 4. Skype or some game doesn't work
 
 The socks proxy only work for TCP protocol. Any apps like Skype or game communicate through UDP won't work. 
-----
+
