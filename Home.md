@@ -1,20 +1,20 @@
 ## What is it?
 
-This project is intended to develop tethering tool kits over un-jailbreak iPhone. It is forked from project in https://code.google.com/p/iphone-socks-proxy/. Current focus is to make this up-to-date, support new iOS and add some new features.
+This project is to develop tethering tool kits for an un-jailbreak iPhone. It forks from [the abandoned project](https://code.google.com/p/iphone-socks-proxy/). The current focus is to make this up-to-date, support new iOS and add new features.
 
 ## What is the Requirement?
 * An iOS developer certificate. It is free now.
 * iPhone without jailbreak
 * Xcode  
-* Wifi network, either Ad hoc network created by your computer or a portable wifi router.
+* Wifi network, either an ad hoc network created by your computer or a portable wifi router.
 
 ## What is New?
 
-So far I have added the following new features:
+So far, I have added the following new features:
 
-1. Support any size of iDevice.
+1. Supported any size of iDevice.
 
-1. Add DNS forwarder on iPhone. This DNS server is modified version of forwarding DNS server from TOR project. The local DNS server connects to remote DNS over TCP. It can also pass through socks5 proxy if set it up. This comes in handy for use case where you use portable WI-FI router to share your un-jailbreak iPhone connection with multiple devices.
+1. Added DNS forwarder on iPhone. This DNS server is a modified version of the forwarding DNS server from the TOR project. The local DNS server connects to a remote DNS over TCP. It can also pass through the socks5 proxy. It is handy for the use case where you use a portable WI-FI router to share your un-jailbreak iPhone connection with multiple devices.
 
 1. **[Updated on Nov 10, 2013]** To use SSH by socksify tsocks, I applied a patch for Mac port version tsocks. See my repo https://github.com/rickyzhang82/tsocks_dnsdirect.
 
@@ -24,9 +24,9 @@ So far I have added the following new features:
 
 Planned new features under development:
 
-1. ~~Add HTTP proxy. This is for iPad device which only support HTTP proxy.~~ [Done.]
+1. ~~Add HTTP proxy. This is for iPad devices that only support HTTP proxy.~~ [Done.]
 
-2. ~~Refactor GUI to be more user friendly.~~ [Done.]
+2. ~~Refactor GUI to be more user-friendly.~~ [Done.]
 
 ## Additional Links
 
