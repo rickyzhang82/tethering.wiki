@@ -18,5 +18,5 @@ It will uses your socks5 setting, instead of using system wide proxy setting.
 ----
 ### 4. Skype or some game doesn't work
 
-The socks proxy only work for TCP protocol. Any apps communicate through UDP won't work. 
-
+The socks proxy only work for TCP protocol. Any apps like Skype or game communicate through UDP won't work. 
+----
